@@ -30,6 +30,9 @@ o css animations and keyframes
 o scroll-driven animations
 o website designing
 o interactive elements
+o navgiation bar stuff
+
+0 mainly brushed up my html and css skills
 
 ## How to Run:
 
