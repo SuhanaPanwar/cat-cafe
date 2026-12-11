@@ -199,7 +199,10 @@ a {
     position: absolute;
     right: 2%;
     top: 5px;
-    font-size: 28px;
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    border-radius: 0
 }
 
 @keyframes kitty-walk {
@@ -210,4 +213,98 @@ a {
     to {
         left: calc(98% - 75px)
     }
+}
+
+.order-builder {
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap:15px;
+    border: 2px solid #91b5d5;
+    box-shadow: 0 8px 20px #65443840;
+    background-color: #e2eaf3
+}
+
+.order-builder input {
+    position: absolute;
+    opacity: 0;
+}
+
+.order-builder label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #e6f0fa;
+    border: 2px solid #a9c9e3;
+    border-radius: 25px;
+    padding: 15px;
+    cursor: url("assets/cursor.png"), pointer;
+}
+
+.order-builder input:checked + label {
+    background-color: #a9c9e3;
+    border-color: #759ab9;
+}
+
+.order-builder input:focus-visible + label {
+    outline: 2px solid #654438
+}
+
+.order-builder label::before {
+    content:"꩜";
+    font-size: 25px;
+}
+
+.order-builder input:checked + label::before {
+    content: "✔";
+}
+
+.order-builder button {
+    grid-column: 1/-1;
+    justify-self: center;
+    background-color: #edf5fc;
+    color: #654438;
+    border: 2px dashed #759ab9;
+    border-radius: 25px;
+    box-shadow: none;
+    padding: 10px 35px;
+    margin-top: 10px;
+    font-family: inherit;
+    font-size: 18px;
+    cursor: url(assets/cursor.png), pointer;
+}
+
+.order-tray {
+    display: none;
+    grid-column: 1/-1;
+    background-color: #f5faff;
+    border: 2px dashed #759ab9;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.order-builder:has(input:checked) .order-tray {
+    display: block;
+}
+
+.order-tray h3 {
+    margin: 5px
+}
+
+.order-tray p {
+    display: none;
+    margin: 8px;
+}
+
+#pick-strawberry:checked ~ .order-tray .tray-strawberry,
+#pick-peach:checked ~ .order-tray .tray-peach,
+#pick-matcha:checked ~ .order-tray .tray-matcha,
+#pick-blueberry:checked ~ .order-tray .tray-blueberry,
+#pick-mango:checked ~ .order-tray .tray-mango,
+#pick-honeydew:checked ~ .order-tray .tray-honeydew {
+    display: block;
 }
