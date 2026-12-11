@@ -9,12 +9,13 @@ ________________________________
 
 - animated loading screen
 - cat gallery
+- cat cards float
 - pastry menu with pics and prices
 - interactive pastry selection and order tray
 - Custom cat-themed cursor and website icon thing
 - pastel blue and white checkered background
 - scroll-powered kitty that travels toward a macroon
-- Sticky navigation and smooth scrolling
+- Sticky navigation that has animated underline and smooth scrolling
 - Custom scrollbar, text shadows, and decorative borders
 
 ## Built With:
