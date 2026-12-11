@@ -19,27 +19,27 @@ ________________________________
 
 ## Built With:
 
-o html
-o css
-o vs code
+- html
+- css
+- vs code
 
 ## What I learned:
 
-o css grid and flexbox
-o css animations and keyframes
-o scroll-driven animations
-o website designing
-o interactive elements
-o navgiation bar stuff
+- css grid and flexbox
+- css animations and keyframes
+- scroll-driven animations
+- website designing
+- interactive elements
+- navgiation bar stuff
 
-0 mainly brushed up my html and css skills
+- mainly brushed up my html and css skills
 
 ## How to Run:
 
-1.download or clone this repo
-2.open index.html in your browse
-3.enjoy your visit to cat cafe!
+1. download or clone this repo
+2. open index.html in your browse
+3. enjoy your visit to cat cafe!
 
 ## NOTE:
-o for the best experience, use a browser that supports css scroll-driven animations
-o the pastry ordering feature is a simulation and does not process real orders
+- for the best experience, use a browser that supports css scroll-driven animations
+- the pastry ordering feature is a simulation and does not process real orders
