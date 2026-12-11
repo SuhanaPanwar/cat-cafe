@@ -7,15 +7,15 @@ ________________________________
 
 ## Features:
 
-o animated loading screen
-o cat gallery
-o pastry menu with pics and prices
-o interactive pastry selection and order tray
-o Custom cat-themed cursor and website icon thing
-o pastel blue and white checkered background
-o scroll-powered kitty that travels toward a macroon
-o Sticky navigation and smooth scrolling
-o Custom scrollbar, text shadows, and decorative borders
+- animated loading screen
+- cat gallery
+- pastry menu with pics and prices
+- interactive pastry selection and order tray
+- Custom cat-themed cursor and website icon thing
+- pastel blue and white checkered background
+- scroll-powered kitty that travels toward a macroon
+- Sticky navigation and smooth scrolling
+- Custom scrollbar, text shadows, and decorative borders
 
 ## Built With:
 
