@@ -3,7 +3,8 @@
 cat cafe >>> a few kitties and a pastry for the cat cafe, as well as some other cute features!
 
 ## Demo Link:
-________________________________
+
+https://suhanapanwar.github.io/cat-cafe/
 
 ## Features:
 
