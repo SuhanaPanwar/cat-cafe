@@ -18,11 +18,13 @@ h1 {
     font-size: 40px;
     padding: 25px;
     margin: 0;
+    text-shadow: 2px 2px #ffffff;
 }
 
 h2 {
     font-size: 28px;
     margin-top: 40px;
+    text-shadow: 2px 2px #ffffff;
 }
 
 img {
@@ -55,6 +57,9 @@ nav {
     display: flex;
     justify-content: center;
     gap: 40px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 nav a {
@@ -66,6 +71,7 @@ nav a {
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 115px;
 }
 
 footer {
@@ -73,6 +79,7 @@ footer {
     padding: 25px;
     margin-top: 50px;
     font-size: 16px;
+    text-shadow: 2px 2px #ffffff;
 }
 
 footer h2 {
@@ -167,5 +174,40 @@ a {
     to {
         opacity: 0;
         visibility: hidden;
+    }
+}
+
+.kitty-track {
+    position: sticky;
+    top: 58px;
+    z-index: 9;
+    height: 45px;
+    background-color: #cedeed;
+    border-bottom: 2px dashed #a9c9e3;
+}
+
+.scroll-kitty {
+    position: absolute;
+    width: 35px;
+    top: 5px;
+    left: 2%;
+    animation: kitty-walk linear both;
+    animation-timeline: scroll(root block);
+}
+
+.kitty-goal {
+    position: absolute;
+    right: 2%;
+    top: 5px;
+    font-size: 28px;
+}
+
+@keyframes kitty-walk {
+    from {
+        left: 2%;
+    }
+
+    to {
+        left: calc(98% - 75px)
     }
 }
